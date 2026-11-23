@@ -3,6 +3,9 @@
     "schema": 2,
     "app": "eugrifo"
   },
+  "_deleted": {
+    "f54d5b69-9723-40e3-b505-1e7395a304b1": "2026-11-23T01:19:15.458Z"
+  },
   "https://laurakbuzz.com/2020/05/19/lets-discuss-gamings-best-loading-screens-before-this-loading-screen-of-a-year-abolishes-them/": {
     "date": "2026-09-17",
     "title": "Let’s Discuss Gaming’s Best Loading Screens, Before this Loading Screen of a Year Abolishes Them – LauraKBuzz.com",
@@ -21,27 +24,6 @@
         "suffix": "",
         "created_at": "2026-09-17T00:00:00.000Z",
         "updated_at": "2026-09-17T00:00:00.000Z"
-      }
-    ]
-  },
-  "https://itch.io/game/edit/3202712": {
-    "date": "2026-09-06",
-    "title": "Edit project - itch.io",
-    "thumbnail": "",
-    "tags": [],
-    "summary": "",
-    "page_comment": "",
-    "updated_at": "2026-09-06T00:00:00.000Z",
-    "highlights": [
-      {
-        "id": "f54d5b69-9723-40e3-b505-1e7395a304b1",
-        "highlight": "CREATE YOUR OWN PATH",
-        "color": "#90ee90",
-        "highlight_note": "",
-        "prefix": "",
-        "suffix": "",
-        "created_at": "2026-09-06T00:00:00.000Z",
-        "updated_at": "2026-09-06T00:00:00.000Z"
       }
     ]
   },
